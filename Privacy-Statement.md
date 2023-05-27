@@ -1,4 +1,4 @@
-DeepLinkTest focuses on the protection of your personal privacy. We do not need any of your personal information and this Privacy Statement explains the data collection and use. This privacy statement is applicable to all services related to the DeepLinkTest app product.
+DeepLinkTest focuses on the protection of your personal privacy. We do not need any of your information and this Privacy Statement explains the collection and use of data. This privacy statement applies to all services related to the DeepLinkTest app.
 
 Collection of your personal information
 
