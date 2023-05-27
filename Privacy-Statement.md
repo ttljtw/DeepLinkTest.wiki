@@ -1,12 +1,15 @@
 DeepLinkTest focuses on the protection of your personal privacy. We do not need any of your personal information and this Privacy Statement explains the data collection and use. This privacy statement is applicable to all services related to the DeepLinkTest app product.
 
 Collection of your personal information
+
 None.
 
 Control your personal information
+
 None.
 
 Security of your personal information
+
 Not involved.
 
 Privacy Statement Amendments:
